@@ -96,3 +96,15 @@ Only topics taught in the course, plus pandas and matplotlib:
 - Scores compare each car only with the other cars that pass the filters, so the same car can score differently in different searches.
 - The date check confirms the YYYY-MM-DD format but does not reject future dates.
 
+- # Progress record – APEX INTELLIGENCE
+
+| Date | Phase | Work done | Decisions and changes |
+| --- | --- | --- | --- |
+| 28 Nov 2026 | 1. Problem and requirements | Chose the APEX INTELLIGENCE idea; wrote the problem statement, feature table, flowchart and output sketch | Reduced the idea's six modules to five features; merged depreciation into the ownership cost |
+| 28 Nov 2026 | 1. Problem and requirements | Checked the plan against the course materials; set the requirements sheet in the cafeteria template layout | Code limited to course topics plus pandas and matplotlib; saving changed from JSON to pandas CSV |
+| 3 Dec 2026 | 2. Implementation and testing | Wrote the Supercar, Showroom and Garage classes and input validation; wrote and ran 20 tests (all pass) | Fixed the chart axis labels, the legend position and the error-message examples |
+| 3 Dec 2026 | 3. Gradio and file storage | Built the five-tab Gradio app; saved a garage, restarted the app and reloaded it; took screenshots | Shortened table headers and set column widths; removed star-unpacking (not taught) |
+| 4 Dec 2026 | 2 and 3 combined | Merged the tests into apex.py so the project is two files (main file and GUI); added the black and red theme | Changed `from apex import` to `import apex` to match the Week 6 notes; regenerated the test log |
+| [date] | Database update | Expanded supercars.csv from 8 to 37 cars | Updated the test expectations to the new results; 20 of 20 tests pass |
+| 5 Dec 2026 | 4. Final report | Wrote the final report and README; uploaded the project to GitHub | — |
+
