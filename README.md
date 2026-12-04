@@ -96,6 +96,3 @@ Only topics taught in the course, plus pandas and matplotlib:
 - Scores compare each car only with the other cars that pass the filters, so the same car can score differently in different searches.
 - The date check confirms the YYYY-MM-DD format but does not reject future dates.
 
-## AI use
-
-Claude (Anthropic) was used to help plan the project, write and test the code, and draft the documentation. All results were checked by running the tests and the app. See section 5.5 of the final report for details.
