@@ -1,0 +1,21 @@
+#,Type,Test input,Expected result,Actual result,Pass/Fail
+1,Normal,"Recommend: AED 1,500,000, 600 hp, AED 80,000/yr, Balanced, Any",Dodge Charger Hellcat 79.7; Dodge Challenger SRT Demon 170 77.9; Chevrolet Corvette Z06 71.3,Dodge Charger Hellcat 79.7; Dodge Challenger SRT Demon 170 77.9; Chevrolet Corvette Z06 71.3,PASS
+2,Normal,"Ownership: McLaren 750S, 10,000 km/yr, AED 2.80/L, 12%/yr, 5 years","Value AED 659,664.90; total AED 904,915.10; AED 18.10/km","Value AED 659,664.90; total AED 904,915.10; AED 18.10/km",PASS
+3,Normal,Battle: McLaren 750S vs Ferrari 296 GTB,McLaren 750S wins 4-1,McLaren 750S wins 4-1,PASS
+4,Normal,"Database search: make Ferrari, min hp 0","Ferrari 296 GTB, Ferrari SF90 Stradale, Ferrari Purosangue, Ferrari 812 Competizione","Ferrari 296 GTB, Ferrari SF90 Stradale, Ferrari Purosangue, Ferrari 812 Competizione",PASS
+5,Boundary,"Recommend with budget exactly AED 1,250,000 (750S price)",McLaren 750S not included,McLaren 750S not included,PASS
+6,Boundary,"Ownership: 750S, 1 year, 0% depreciation","Total AED 62,916.00; AED 6.29/km","Total AED 62,916.00; AED 6.29/km",PASS
+7,Boundary,"Battle: 750S vs SF90 Stradale, both 800 Nm torque",Torque row shows Tie,Torque row shows Tie,PASS
+8,Boundary,"Budget at the minimum, AED 100,000",Accepted; No car fits; try a higher budget,Accepted; No car fits; try a higher budget,PASS
+9,Boundary,"Budget just below the minimum, AED 99,999","The budget must be between 100,000 and 50,000,000.","The budget must be between 100,000 and 50,000,000.",PASS
+10,Invalid,Budget entered as '1.5 million',"Enter the budget as a number, e.g. 1500000.","Enter the budget as a number, e.g. 1500000.",PASS
+10b,Retry,Corrected budget '1500000',Dodge Charger Hellcat 79.7; Dodge Challenger SRT Demon 170 77.9; Chevrolet Corvette Z06 71.3,Dodge Charger Hellcat 79.7; Dodge Challenger SRT Demon 170 77.9; Chevrolet Corvette Z06 71.3,PASS
+11,Invalid,Depreciation entered as 60%,The depreciation rate must be between 0 and 50.,The depreciation rate must be between 0 and 50.,PASS
+12,Invalid,Battle: the same car chosen twice,Choose two different cars.,Choose two different cars.,PASS
+13,Invalid,Owner name left blank,Enter the owner name.,Enter the owner name.,PASS
+13b,Retry,Owner name corrected to '  arindam nagar ',Arindam Nagar,Arindam Nagar,PASS
+14,Invalid,Purchase date '2026-13-01',The month must be 1-12 and the day 1-31.,The month must be 1-12 and the day 1-31.,PASS
+14b,Retry,Purchase date corrected to '2025-03-10',2025-03-10,2025-03-10,PASS
+15,Normal,"Garage: 750S (AED 1,250,000) + 911 Turbo S (AED 1,000,000), services 7,500 + 2,000","Value AED 2,250,000.00; services AED 9,500.00","Value AED 2,250,000.00; services AED 9,500.00",PASS
+16,Save/reload,"Save the garage, delete the object, load 'Arindam Nagar' from the file","2 cars; value AED 2,250,000.00; services AED 9,500.00","2 cars; value AED 2,250,000.00; services AED 9,500.00",PASS
+17,Invalid,"Load the owner 'Ali', who was never saved",No saved garage for Ali,No saved garage for Ali,PASS
