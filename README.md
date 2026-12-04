@@ -90,16 +90,6 @@ Only topics taught in the course, plus pandas and matplotlib:
 - Gradio: Blocks, Tabs, Textbox, Dropdown, Radio, Button, Dataframe, Plot, State and `gr.Error`
 - pandas `read_csv` and `to_csv` for the files; matplotlib for the charts
 
-## Screenshots
-
-| Saved before restart | Loaded after restart |
-| --- | --- |
-| ![Garage saved](screenshots/05b_garage_saved.png) | ![Garage reloaded](screenshots/06b_garage_reloaded_after_restart.png) |
-
-| Invalid entry | Corrected entry |
-| --- | --- |
-| ![Invalid budget](screenshots/04a_recommend_invalid.png) | ![Corrected budget](screenshots/04b_recommend_corrected.png) |
-
 ## Limitations
 
 - Car prices and specifications are fixed, indicative figures in `supercars.csv`, not live dealer prices.
