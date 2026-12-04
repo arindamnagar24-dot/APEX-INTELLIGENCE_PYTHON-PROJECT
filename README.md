@@ -1,13 +1,8 @@
 # APEX INTELLIGENCE
 
-**Beyond performance. Smarter ownership.**
+APEX INTELLIGENCE is a Python and Gradio app that helps supercar buyers make smarter, more informed decisions. Users can search a database of eight supercars, compare two cars metric by metric, and calculate multi-year ownership costs including fuel, insurance, maintenance and depreciation. Its recommendation engine filters cars by budget, horsepower and running cost, then ranks the top three by priority. A personal garage saves to a CSV file and reloads after restarting.
 
-Supercar buyers often know a car's price and power but not its true cost of ownership. APEX INTELLIGENCE solves this in one app: it compares supercars, adds up fuel, insurance, maintenance and depreciation, and recommends the best cars for a buyer's budget and priorities, so they can choose with facts rather than brand or looks.
 
-Course project for **Introduction to Python Programming (DBTE7556)**, Symbiosis International University, Dubai.
-Student: Arindam Nagar – 26030321005
-
-![Recommend tab](screenshots/04b_recommend_corrected.png)
 
 ## Features
 
